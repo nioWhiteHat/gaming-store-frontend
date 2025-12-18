@@ -1,0 +1,119 @@
+.BrowseGamesContainer {
+    display: flex;
+    flex-direction: column; /* Stack Grid on top, Pagination on bottom */
+    align-items: center;
+    
+    
+    box-sizing: border-box;
+    padding: 20px;
+}
+
+/* Card Container: Handles the 3-per-row logic */
+.BrowseGamesCardContainer {
+    
+    display: flex;
+    flex-wrap: wrap;        /* CRITICAL: Allows cards to drop to the next line */
+    justify-content: center; 
+    gap: 20px;              /* Space between cards */
+    width: 100%;
+    max-width: 60rem;
+    min-width: 60rem;
+}
+.BrowseGameCard:hover{
+    cursor: pointer;
+    background-color:var(---color-hover) ;
+}
+/* Individual Card */
+.BrowseGameCard {
+   
+    display: flex;
+    flex-direction: column;
+    background-color: var(--color-card-bg);
+    width: 30%;             
+    height: 300px;          
+    
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1); /* Optional: makes it look like a card */
+   
+    border-radius: 8px;
+    overflow: hidden;       /* Ensures image doesn't poke out rounded corners */
+}
+
+/* Image Wrapper */
+.BrowseGameimage {
+    width: 100%;
+    height: 65%;            /* Image takes up top 70% of the card */
+}
+
+/* The Actual Image */
+.BrowseGameimageImg {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;      /* "Squishes" and crops the image to fill the box perfectly without distortion */
+    /* Use 'object-fit: fill' if you WANT distortion/squishing */
+}
+
+.BrowseGameInfo {
+    
+    height: 30%;            /* Text takes up bottom 30% */
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.BrowseGameMetaData{
+    margin-right: 50px;
+    margin-left: 50px;
+    display: flex;
+    width: 40rem;
+    height: 200px;
+    justify-content: space-between;
+    align-items: center;
+
+}
+.BrowseGamesPage{
+    width:4rem;
+    height: 2.5rem;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    background-color:var(--color-card-bg);
+    border-radius: 7px;
+}
+.BrowseGamesPage:hover{
+    cursor: pointer;
+}
+.BrowseGamesPageActive{
+    background-color: var(---active);
+}
+.GamesPageLayoutContainer{
+    display: flex;
+    justify-content: center;
+    
+}
+.GenreSidePanelConrainer{
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+    margin-top: 2rem;
+    display: flex;
+    flex-direction: column;
+    height: fit-content;
+    width: fit-content;
+    padding-left: 3rem;
+    padding-right: 3rem;
+    background-color: var(--color-card-bg);
+    border-radius: 6px;
+    justify-content: space-between;
+    gap: 1rem;
+}
+.genreField{
+    display: flex;
+    padding: 5px;
+    width: 100%;
+    border-radius: 6px;
+    background-color: var(--genres);
+    justify-content: center;
+}
+.genreField:hover{
+    cursor: pointer;
+}
